@@ -331,7 +331,11 @@ npx vercel --prod
 ## 🤝 Connect With Me
 
 🌐 Portfolio: https://portfolio-janvi1.vercel.app
+
 💼 LinkedIn: www.linkedin.com/in/janvikhandelwal1103
+
 💻 GitHub: https://github.com/Janvi-0
+
 📧 Email: janvikhandelwal1103@gmail.com
+
 ---
