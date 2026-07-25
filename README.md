@@ -136,16 +136,6 @@ The included `vercel.json` ensures all client-side navigation routes fallback pr
 
 ---
 
-## Screenshots
-
-> *Placeholder: Add application screenshots here.*
-
-| Desktop Dark Theme | Mobile View |
-|:---:|:---:|
-| ![Desktop Screenshot](https://via.placeholder.com/800x450?text=Desktop+Portfolio+Preview) | ![Mobile Screenshot](https://via.placeholder.com/350x700?text=Mobile+Portfolio+Preview) |
-
----
-
 ## Future Improvements
 
 - 🌐 **Blog & Technical Articles Section**: Integration with MDX or Hashnode API to publish software engineering articles.
