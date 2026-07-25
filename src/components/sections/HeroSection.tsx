@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { Download, Mail, Sparkles, MapPin, Award, FileCode, CheckCircle2, ChevronRight } from 'lucide-react';
+import { Mail, Sparkles, MapPin, Award, FileCode, CheckCircle2, ChevronRight } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from '../common/SocialIcons';
 import { PERSONAL_INFO } from '../../data/portfolioData';
 
@@ -120,21 +120,12 @@ export const HeroSection: React.FC = () => {
               transition={{ duration: 0.4, delay: 0.25 }}
               className="pt-2 flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start"
             >
-              {/* Resume Button */}
+              {/* Contact Button */}
               <a
                 href="#contact"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 text-white font-semibold text-sm tracking-wide shadow-md shadow-indigo-600/25 hover:scale-105 transition-all duration-200 group border border-indigo-400/30"
               >
-                <Download className="w-4 h-4 group-hover:-translate-y-0.5 transition-transform" />
-                <span>Download Resume</span>
-              </a>
-
-              {/* Contact Button */}
-              <a
-                href="#contact"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl glass-button text-slate-800 dark:text-gray-200 hover:text-slate-900 dark:hover:text-white font-semibold text-sm transition-all"
-              >
-                <Mail className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />
+                <Mail className="w-4 h-4 group-hover:scale-110 transition-transform" />
                 <span>Contact Me</span>
               </a>
 

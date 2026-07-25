@@ -13,7 +13,7 @@ A modern developer portfolio built with **React 19**, **TypeScript**, **Tailwind
 
 ## 🚀 Live Demo
 
-🌐 **https://portfolio-janvi1.vercel.app**
+Experience the live application here: **[https://portfolio-janvi1.vercel.app](https://portfolio-janvi1.vercel.app)**
 
 ---
 
