@@ -155,7 +155,7 @@ export const PROJECTS: Project[] = [
       "Identified critical churn factors (contract type, monthly charges, tenure) for retention strategies"
     ],
     techStack: ["Python", "Pandas", "NumPy", "Scikit-learn", "XGBoost", "Random Forest", "Matplotlib"],
-    githubUrl: "https://github.com/Janvi-0/Customer-Churn-Prediction",
+    githubUrl: "https://github.com/Janvi-0/customer-churn-prediction-analysis",
     liveUrl: "https://github.com/Janvi-0",
     featured: true,
     category: "Data Science",
