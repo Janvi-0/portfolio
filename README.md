@@ -5,262 +5,98 @@
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-38BDF8?logo=tailwindcss)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite)
 ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-Animation-ff69b4)
-![License](https://img.shields.io/badge/License-MIT-green)
 ![Deployment](https://img.shields.io/badge/Deployment-Vercel-black?logo=vercel)
 
-A modern, responsive, and high-performance developer portfolio built with **React 19**, **TypeScript**, **Tailwind CSS 4**, and **Framer Motion**. The portfolio showcases software engineering projects, AI research, technical skills, leadership experience, and competitive programming achievements through a clean, interactive, and production-ready user experience.
+A modern developer portfolio built with **React 19**, **TypeScript**, **Tailwind CSS 4**, and **Framer Motion**, showcasing software engineering projects, AI research, technical skills, leadership experience, and competitive programming achievements.
 
 ---
 
-# 🚀 Live Demo
+## 🚀 Live Demo
 
 🌐 **https://portfolio-janvi1.vercel.app**
 
 ---
 
-# ✨ Highlights
+## ✨ Highlights
 
-- ⚡ Built with **React 19 + TypeScript**
-- 🎨 Modern UI with smooth **Framer Motion** animations
-- 🌙 Light, Dark & System Theme Support
-- 📱 Fully Responsive Design
-- 🚀 Optimized using **Vite**
-- 🔬 Showcases AI & Full Stack Projects
-- 📈 SEO Optimized
-- ☁️ Deployed on **Vercel**
-
----
-
-# 📸 Screenshots
-
-> *(Add screenshots after uploading them)*
-
-### Home
-
-![Home](./screenshots/home.png)
-
-### Projects
-
-![Projects](./screenshots/projects.png)
-
-### Skills
-
-![Skills](./screenshots/skills.png)
+- ⚡ React 19 + TypeScript
+- 🎨 Framer Motion animations
+- 🌙 Light / Dark / System theme
+- 📱 Fully responsive
+- 🚀 Optimized with Vite
+- 🔬 AI & Full Stack projects
+- ☁️ Deployed on Vercel
 
 ---
 
-# ✨ Features
+## ✨ Features
 
-## ⚡ Interactive Hero Section
-
-- Dynamic typing animation
-- Animated code editor preview
-- Smooth entrance animations
-
-## 🎨 Theme Switching
-
-- Light Mode
-- Dark Mode
-- System Theme
-- Theme persistence
-
-## 💻 Skills Matrix
-
-Interactive categorized skills including
-
-- Programming Languages
-- Frontend
-- Backend
-- AI & Machine Learning
-- Databases
-- Developer Tools
-- Computer Science Fundamentals
-
-## 🚀 Featured Projects
-
-Showcases projects with
-
-- Technology badges
-- GitHub repository links
-- Live demo links
-- Expandable descriptions
-- Responsive project cards
-
-## 🔬 AI Research
-
-Dedicated research section featuring **DentalGPT**, including
-
-- Gemini 1.5 Vision API
-- LangChain
-- FAISS Vector Database
-- Retrieval-Augmented Generation (RAG)
-
-## 🏆 Achievements
-
-Highlights include
-
-- 400+ LeetCode Problems Solved
-- AIR 16 – NAAT
-- Smart India Hackathon (SIH) Qualification
-
-## 👥 Leadership
-
-Leadership timeline including
-
-- Oratory Head
-- Media Coordinator
-- Student Leadership Activities
-
-## 📬 Contact
-
-- Email
-- GitHub
-- LinkedIn
-- LeetCode
-- Copy-to-Clipboard Email
-
-## 📱 Responsive Design
-
-- Desktop
-- Tablet
-- Mobile
-- Custom Cursor Effects
+- **Interactive Hero** — Animated typing effect with VS Code-inspired code preview.
+- **Theme Switcher** — Light, Dark, and System modes with persistence.
+- **Skills Matrix** — Categorized technical skills.
+- **Project Showcase** — GitHub, Live Demo, tech stack, and expandable details.
+- **DentalGPT Research** — Gemini Vision, LangChain, FAISS, and RAG.
+- **Achievements** — LeetCode, AIR 16, SIH Qualification.
+- **Leadership** — Oratory Head and Media Coordinator.
+- **Contact Section** — GitHub, LinkedIn, Email, LeetCode.
+- **Responsive Design** — Desktop, tablet, and mobile support.
 
 ---
 
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
-## Frontend
-
-- React 19
-- TypeScript
-- Vite
-
-## Styling
-
-- Tailwind CSS 4
-- Framer Motion
-- Lucide React
-- clsx
-- tailwind-merge
-
-## Featured Project Technologies
-
-- Gemini 1.5 Vision API
-- LangChain
-- FAISS
-- Sentence Transformers
-- Node.js
-- Express.js
-- PostgreSQL
-- Prisma ORM
+| Category | Technologies |
+|----------|--------------|
+| Frontend | React 19, TypeScript, Vite |
+| Styling | Tailwind CSS 4, Framer Motion |
+| Icons | Lucide React |
+| AI | Gemini 1.5 Vision, LangChain, FAISS |
+| Backend | Node.js, Express.js |
+| Database | PostgreSQL, Prisma ORM |
 
 ---
 
-# 📂 Folder Structure
+## 📂 Project Structure
 
 ```text
-portfolio/
-├── public/
-│   ├── favicon.svg
-│   └── icons.svg
-│
-├── src/
-│   ├── components/
-│   │   ├── common/
-│   │   ├── layout/
-│   │   └── sections/
-│   │
-│   ├── context/
-│   ├── data/
-│   ├── types/
-│   ├── utils/
-│   │
-│   ├── App.tsx
-│   ├── index.css
-│   └── main.tsx
-│
-├── index.html
-├── vercel.json
-├── tailwind.config.js
-├── tsconfig.json
-└── package.json
+src/
+├── components/
+├── context/
+├── data/
+├── types/
+└── utils/
 ```
 
 ---
 
-# 🏗 Architecture
+## ⚙ Getting Started
 
-```text
-Browser
-      │
-      ▼
-React + TypeScript
-      │
-      ▼
-Reusable Components
-      │
-      ▼
-Portfolio Data
-      │
-      ▼
-Framer Motion + Tailwind CSS
-      │
-      ▼
-Responsive UI
-```
-
----
-
-# ⚙ Installation
-
-## Prerequisites
-
-- Node.js 18+
-- npm 9+
-
-## Clone Repository
+### Clone
 
 ```bash
 git clone https://github.com/Janvi-0/portfolio.git
-
 cd portfolio
 ```
 
-## Install Dependencies
+### Install
 
 ```bash
 npm install
 ```
 
-## Run Development Server
+### Run
 
 ```bash
 npm run dev
 ```
 
-Open
-
-```
-http://localhost:5173
-```
-
----
-
-# 📦 Production Build
+### Build
 
 ```bash
 npm run build
 ```
 
-Runs
-
-- TypeScript type checking
-- Vite production build
-
----
-
-# 👀 Preview Production Build
+### Preview
 
 ```bash
 npm run preview
@@ -268,74 +104,26 @@ npm run preview
 
 ---
 
-# 🚀 Deployment
+## 🚀 Deployment
 
-This project is deployed on **Vercel** and supports automatic deployments from GitHub.
-
-### Deploy using CLI
-
-```bash
-npx vercel --prod
-```
-
-### Deploy from Dashboard
-
-1. Push changes to GitHub
-2. Import the repository into Vercel
-3. Select **Vite**
-4. Click **Deploy**
+The project is deployed on **Vercel** with automatic GitHub deployments.
 
 ---
 
-# ⚡ Performance
+## 📈 Future Improvements
 
-- Optimized production build with Vite
-- Responsive mobile-first design
-- Fast page rendering
-- Optimized assets
-- Smooth animations
-- Efficient component structure
-
----
-
-# ♿ Accessibility
-
-- Semantic HTML
-- Responsive layouts
-- Keyboard-friendly navigation
-- Accessible color contrast
-- Mobile-friendly interactions
+- Technical Blog (MDX)
+- Interactive AI demos
+- Live LeetCode statistics
+- Terminal mode
+- Analytics dashboard
+- Multi-language support
 
 ---
 
-# 🔍 SEO
+## 🤝 Connect
 
-- Meta tags
-- Open Graph support
-- JSON-LD Structured Data
-- Optimized page metadata
-
----
-
-# 🚀 Future Improvements
-
-- 🌐 Technical Blog using MDX
-- 🤖 Interactive AI demos
-- 📊 Live LeetCode statistics
-- 🖥 Interactive terminal mode
-- 📈 Analytics dashboard
-- 🌍 Multi-language support
-
----
-
-## 🤝 Connect With Me
-
-🌐 Portfolio: https://portfolio-janvi1.vercel.app
-
-💼 LinkedIn: www.linkedin.com/in/janvikhandelwal1103
-
-💻 GitHub: https://github.com/Janvi-0
-
-📧 Email: janvikhandelwal1103@gmail.com
-
----
+- 🌐 **Portfolio:** https://portfolio-janvi1.vercel.app
+- 💼 **LinkedIn:** https://www.linkedin.com/in/janvikhandelwal1103
+- 💻 **GitHub:** https://github.com/Janvi-0
+- 📧 **Email:** janvikhandelwal1103@gmail.com
