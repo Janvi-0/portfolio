@@ -328,15 +328,10 @@ npx vercel --prod
 
 ---
 
-# 📄 License
+## 🤝 Connect With Me
 
-This project is licensed under the **MIT License**.
-
+🌐 Portfolio: https://portfolio-janvi1.vercel.app
+💼 LinkedIn: www.linkedin.com/in/janvikhandelwal1103
+💻 GitHub: https://github.com/Janvi-0
+📧 Email: janvikhandelwal1103@gmail.com
 ---
-
-# 🤝 Connect With Me
-
-- 🌐 Portfolio: https://portfolio-janvi1.vercel.app
-- 💼 LinkedIn: *(Add your LinkedIn URL)*
-- 💻 GitHub: https://github.com/Janvi-0
-- 📧 Email: *(Add your email)*
