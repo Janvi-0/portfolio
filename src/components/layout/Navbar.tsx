@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Sun, Moon, Monitor, Download, Code2 } from 'lucide-react';
+import { Menu, X, Sun, Moon, Monitor, Code2 } from 'lucide-react';
 import { useTheme } from '../../context/ThemeContext';
 import { PERSONAL_INFO } from '../../data/portfolioData';
 
@@ -98,7 +98,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
           })}
         </nav>
 
-        {/* Action Controls: 3-Mode Theme Switcher & Resume CTA */}
+        {/* Action Controls: 3-Mode Theme Switcher */}
         <div className="flex items-center gap-3">
           {/* Light / Dark / System Mode Cycle Button */}
           <button
@@ -112,15 +112,6 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
               {themeMode}
             </span>
           </button>
-
-          {/* Resume CTA */}
-          <a
-            href="#contact"
-            className="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold tracking-wide text-white rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:opacity-90 transition-all duration-200 shadow-md shadow-indigo-600/20 border border-indigo-400/30 hover:scale-105"
-          >
-            <Download className="w-3.5 h-3.5" />
-            <span>Resume</span>
-          </a>
 
           {/* Mobile Menu Trigger */}
           <button
@@ -157,14 +148,6 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
                   {link.name}
                 </a>
               ))}
-              <a
-                href="#contact"
-                onClick={() => setMobileMenuOpen(false)}
-                className="mt-3 flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold text-xs"
-              >
-                <Download className="w-4 h-4" />
-                <span>Download Resume</span>
-              </a>
             </div>
           </motion.div>
         )}
